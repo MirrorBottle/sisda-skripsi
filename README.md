@@ -217,9 +217,6 @@
 - 🔴 `"dimana"` → seharusnya `"di mana"`
 - 🟡 `"periodikal"` → sebaiknya `"periodik"` (lebih baku)
 
-### Halaman 59
-- 🟠 Duplikasi penomoran: `"Gambar 4.5"` sudah digunakan di halaman 56.
-
 ### Halaman 60
 - 🟡 `"kodingan"` bersifat informal, sebaiknya `"pengodean"`. Secara umum tidak ada typo fatal.
 
@@ -383,26 +380,25 @@
 | 50 | 53 | 🔴 | `"ditandain"` | `"ditandai"` |
 | 51 | 57 | 🔴 | `"diberrikan"` | `"diberikan"` |
 | 52 | 58 | 🟠 | Referensi ke `"tabel 4.1"` | Seharusnya `"tabel 4.2"` |
-| 53 | 59 | 🟠 | Duplikasi `"Gambar 4.5"` | Perbaiki urutan penomoran |
-| 54 | 61 | 🔴 | `"dimana"` (berulang) | `"di mana"` |
-| 55 | 64 | 🔴 | `"Continuos"` (2x) | `"Continuous"` |
-| 56 | 64 | 🔴 | `"Actons"` | `"Actions"` |
-| 57 | 66 | 🔴 | `"Secretd"` | `"Secret"` |
-| 58 | 68 | 🔴 | `"terscbut"` | `"tersebut"` |
-| 59 | 69 | 🔴 | `"disamping"` | `"di samping"` |
-| 60 | 70 | 🟠 | Judul Gambar 4.17 merujuk tabel yang salah | Perbaiki keterangan gambar |
-| 61 | 72 | 🔴 | `"beebrapa"` | `"beberapa"` |
-| 62 | 72 | 🟠 | Double penomoran `"Issue #4"` | Perbaiki urutan nomor |
-| 63 | 73 | 🔴 | `"ditumpilkan"` | `"ditampilkan"` |
-| 64 | 77 | 🟠 | Duplikasi `"Issue #10"` | Perbaiki urutan nomor |
-| 65 | 78 | 🔴 | `"Impelemntasi"` | `"Implementasi"` |
-| 66 | 81 | 🔴 | `"pendantangan"` (2x) | `"penandatangan"` |
-| 67 | 83 | 🟠 | `"dilihat pada 4.34"` | `"dilihat pada Gambar 4.34"` |
-| 68 | 84 | 🟠 | Teks menyebut Gambar 4.34, tampil 4.35 | Seragamkan nomor gambar |
-| 69 | 93 | 🔴 | `"Stragety"` (daftar pustaka) | `"Strategy"` |
-| 70 | 96 | 🔴 | `"Inspiras"` (nama jurnal) | `"Inspirasi"` |
-| 71 | 97 | 🔴 | `"diantaranya"` | `"di antaranya"` |
-| 72 | 100 | 🔴 | `"AGROTEKNOOGI"` (tabel lampiran) | `"AGROTEKNOLOGI"` |
+| 53 | 61 | 🔴 | `"dimana"` (berulang) | `"di mana"` |
+| 54 | 64 | 🔴 | `"Continuos"` (2x) | `"Continuous"` |
+| 55 | 64 | 🔴 | `"Actons"` | `"Actions"` |
+| 56 | 66 | 🔴 | `"Secretd"` | `"Secret"` |
+| 57 | 68 | 🔴 | `"terscbut"` | `"tersebut"` |
+| 58 | 69 | 🔴 | `"disamping"` | `"di samping"` |
+| 59 | 70 | 🟠 | Judul Gambar 4.17 merujuk tabel yang salah | Perbaiki keterangan gambar |
+| 60 | 72 | 🔴 | `"beebrapa"` | `"beberapa"` |
+| 61 | 72 | 🟠 | Double penomoran `"Issue #4"` | Perbaiki urutan nomor |
+| 62 | 73 | 🔴 | `"ditumpilkan"` | `"ditampilkan"` |
+| 63 | 77 | 🟠 | Duplikasi `"Issue #10"` | Perbaiki urutan nomor |
+| 64 | 78 | 🔴 | `"Impelemntasi"` | `"Implementasi"` |
+| 65 | 81 | 🔴 | `"pendantangan"` (2x) | `"penandatangan"` |
+| 66 | 83 | 🟠 | `"dilihat pada 4.34"` | `"dilihat pada Gambar 4.34"` |
+| 67 | 84 | 🟠 | Teks menyebut Gambar 4.34, tampil 4.35 | Seragamkan nomor gambar |
+| 68 | 93 | 🔴 | `"Stragety"` (daftar pustaka) | `"Strategy"` |
+| 69 | 96 | 🔴 | `"Inspiras"` (nama jurnal) | `"Inspirasi"` |
+| 70 | 97 | 🔴 | `"diantaranya"` | `"di antaranya"` |
+| 71 | 100 | 🔴 | `"AGROTEKNOOGI"` (tabel lampiran) | `"AGROTEKNOLOGI"` |
 
 ---
 
